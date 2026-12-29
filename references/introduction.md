@@ -70,11 +70,11 @@
 | 1 | **已有研究。** 简述前人发现 X 与哪类结果相关。优先用涵盖 Y 的总称，只有区分子类有助于提出问题时才列举。若沿用第一段的文献，须推进到新的发现或比较。 | Existing research has documented the role of X in [broader outcome]. |
 | 2 | **现实重要性。** 从已有发现转向当前环境的变化，用事实说明为什么研究对象现在尤其需要关注 Y。 | However, as [conditions change], [actors] increasingly need to [address a specific challenge]. |
 | 3 | **具体缺口。** 承接第 2 句的现实需要，指出第 1 句的发现尚不能解释 X 与 Y 的哪一层关系。若已有直接研究，明确待解释的情境、过程或条件。不能以检索未命中断言无人研究。 | How X relates to Y under [specific conditions] remains unclear. |
-| 4 | **结果内涵。** 点明 Y 如何体现应对这一挑战的能力、行为或结果。若第二段已定义 Y，直接解释此处与研究问题有关的具体表现或决定因素。 | Y depends in part on [a specific action or condition]. |
+| 4 | **结果内涵。** 点明 Y 如何体现应对这一挑战的能力、行为或结果。若上段已定义 Y，且研究问题已说明 Y 在当前情境下的具体表现，可直接衔接相关文献，省去单独的解释句。 | Y depends in part on [a specific action or condition]. |
 | 5 | **文献与解释。** 用已核实的研究说明 X 关联哪些行动或过程，再结合理论解释这些行动在第 2 句所述情境下为何可能影响 Y。区分已有证据与本文推论。若预测关系反转，简述哪些力量随条件变化而改变边际响应。 | Prior studies link X to [processes], which may in turn shape Y by [explanation]. |
 | 6 | **本文切入点。** 呼应第 3 句的疑问，明确本文要检验的关系。只在实际考察时点出机制或条件。下一段直接承接这一问题介绍研究设计。 | Accordingly, this study examines the relationship between X and Y, with particular attention to [the focal mechanism or condition]. |
 
-最后连读第 1、3、6 句，确认读者能分清前人已知、尚待解释和本文将检验的内容。再核对第 2 句能否从已有发现自然引出当前问题，第 4、5 句能否解释 Y 的具体含义及 X 可能如何影响 Y。
+最后连读已有发现、研究缺口和本文切入点，确认读者能分清前人已知、尚待解释和本文将检验的内容。再核对现实需要能否从已有发现自然引出当前问题，段中是否说清 Y 的具体含义及 X 可能如何影响 Y。
 
 ### 贡献的分段、篇幅与验收
 
